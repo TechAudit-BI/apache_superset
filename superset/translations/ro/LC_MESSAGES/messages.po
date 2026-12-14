@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 10:36+0100\n"
+"POT-Creation-Date: 2026-12-14 23:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ro\n"
@@ -418,6 +418,10 @@ msgstr "%(rows)d rânduri returnate"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
+msgstr ""
+
+#, python-format
+msgid "%(start)s to %(end)s of %(total)s+"
 msgstr ""
 
 #. i18n: %(suggestion)s is one quoted parameter name.
@@ -6763,6 +6767,9 @@ msgstr "Câmpuri personalizate nevalabile în celulele heatmap agregate"
 msgid "Custom time filter plugin"
 msgstr "Plugin filtru timp personalizat"
 
+msgid "Custom time presets"
+msgstr ""
+
 msgid "Custom width of the screenshot in pixels"
 msgstr "Lățime personalizată a capturii de ecran în pixeli"
 
@@ -9275,6 +9282,12 @@ msgstr "Introduceți o transformare a valorii înainte de validarea față de da
 
 msgid "Enter alert name"
 msgstr "Introduceți numele alertei"
+
+msgid ""
+"Enter custom relative time ranges (e.g., \"Last 5 minutes\", \"Last 2 "
+"hours\"). The number can be up to 4 digits (1 to 9999), and the range "
+"cannot reach before year 1."
+msgstr ""
 
 msgid "Enter duration in seconds"
 msgstr "Introduceți durata în secunde"
@@ -11886,6 +11899,9 @@ msgstr "Operator cumulativ invalid: %(operator)s"
 msgid "Invalid currency code in saved metrics"
 msgstr "Cod valutar nevalid în indicatorii salvați"
 
+msgid "Invalid custom time preset"
+msgstr ""
+
 #, python-format
 msgid "Invalid dashboard id: %(id)s"
 msgstr ""
@@ -12001,6 +12017,12 @@ msgstr "ID-uri de file nevalide: %(tab_ids)s"
 #, fuzzy, python-format
 msgid "Invalid temporal filter value for column %(column)s"
 msgstr "Valoare de filtru temporal invalidă pentru coloana %(column)s"
+
+#, python-format
+msgid ""
+"Invalid time preset: %s. Use the format \"Last <number> <unit>\", e.g. "
+"\"Last 5 minutes\"."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -14492,6 +14514,12 @@ msgstr "Niciunul -> Săgeată"
 
 msgid "None -> None"
 msgstr "Niciunul -> Niciunul"
+
+#, python-format
+msgid ""
+"None of the %(parents)s on this page has %(children)s. Check the \"Linked"
+" to %(parent)s by\" column of the %(children)s level."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -22152,6 +22180,12 @@ msgstr "Rolul a fost duplicat cu succes."
 msgid "The role has been updated successfully."
 msgstr "Rolul a fost actualizat cu succes."
 
+#, python-format
+msgid ""
+"The row limit of %s was reached, so more rows may match. Filter by ID to "
+"find a specific row, or raise the row limit."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -23721,6 +23755,13 @@ msgstr "Acest filtru nu este încă aplicat niciunui grafic"
 msgid "This filter might be incompatible with current %s"
 msgstr "Acest filtru ar putea fi incompatibil cu %s curent"
 
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 #, fuzzy
@@ -24538,6 +24579,9 @@ msgstr "URI de solicitare a tokenului"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+msgid "Too many custom time presets"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
@@ -24561,6 +24605,10 @@ msgid ""
 msgstr ""
 "Au fost solicitate prea multe sub-secțiuni. Maximul permis este %(max)s, "
 "dar au fost solicitate %(count)s."
+
+#, python-format
+msgid "Too many time presets: %s. A dashboard can have at most %s."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -28130,6 +28178,9 @@ msgstr "ex. xy12345.us-east-2.aws"
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "ex., CI/CD Pipeline, Script Analytics"
 
+msgid "e.g., Last 5 minutes"
+msgstr ""
+
 msgid "edit mode"
 msgstr "mod editare"
 
@@ -28412,6 +28463,9 @@ msgstr "minute"
 msgid "month"
 msgstr "lună"
 
+msgid "month to date"
+msgstr ""
+
 #, python-brace-format
 msgid "more than {max} {name}"
 msgstr "mai mult decât {max} {name}"
@@ -28578,6 +28632,9 @@ msgstr "furnizați autorizarea"
 
 msgid "quarter"
 msgstr "trimestru"
+
+msgid "quarter to date"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
@@ -28894,6 +28951,9 @@ msgstr "săptămână terminând sâmbătă"
 msgid "week starting Sunday"
 msgstr "săptămână începând duminică"
 
+msgid "week to date"
+msgstr ""
+
 msgid "working timeout"
 msgstr "timeout lucru"
 
@@ -28911,6 +28971,9 @@ msgstr "y: valorile sunt normalizate în cadrul fiecărui rând"
 
 msgid "year"
 msgstr "an"
+
+msgid "year to date"
+msgstr ""
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""

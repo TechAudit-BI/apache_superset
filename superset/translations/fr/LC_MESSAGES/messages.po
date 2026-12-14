@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 10:36+0100\n"
+"POT-Creation-Date: 2026-12-14 23:56+0000\n"
 "PO-Revision-Date: 2025-06-26 15:34+0200\n"
 "Last-Translator: \n"
 "Language: fr\n"
@@ -411,6 +411,10 @@ msgstr "%(rows)d lignes retournées"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
+msgstr ""
+
+#, python-format
+msgid "%(start)s to %(end)s of %(total)s+"
 msgstr ""
 
 #. i18n: %(suggestion)s is one quoted parameter name.
@@ -6492,6 +6496,9 @@ msgstr ""
 msgid "Custom time filter plugin"
 msgstr "Plugin de filtre horaire personnalisé"
 
+msgid "Custom time presets"
+msgstr ""
+
 msgid "Custom width of the screenshot in pixels"
 msgstr "Largeur personnalisée de la capture d'écran en pixels"
 
@@ -8825,6 +8832,12 @@ msgstr ""
 
 msgid "Enter alert name"
 msgstr "Saisir le nom de l'alerte"
+
+msgid ""
+"Enter custom relative time ranges (e.g., \"Last 5 minutes\", \"Last 2 "
+"hours\"). The number can be up to 4 digits (1 to 9999), and the range "
+"cannot reach before year 1."
+msgstr ""
 
 msgid "Enter duration in seconds"
 msgstr "Saisir la durée en secondes"
@@ -11299,6 +11312,9 @@ msgstr "Operateur cumulatif invalide : %(operator)s"
 msgid "Invalid currency code in saved metrics"
 msgstr "Code de la devise invalide dans les métriques sauvegardés"
 
+msgid "Invalid custom time preset"
+msgstr ""
+
 #, python-format
 msgid "Invalid dashboard id: %(id)s"
 msgstr ""
@@ -11409,6 +11425,12 @@ msgstr "Identifiants d'onglet non valides : %(tab_ids)s"
 #, fuzzy, python-format
 msgid "Invalid temporal filter value for column %(column)s"
 msgstr "Valeur de filtre temporel invalide pour la colonne %(column)s"
+
+#, python-format
+msgid ""
+"Invalid time preset: %s. Use the format \"Last <number> <unit>\", e.g. "
+"\"Last 5 minutes\"."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -13785,6 +13807,12 @@ msgstr "Aucun -> Flèche"
 
 msgid "None -> None"
 msgstr "Aucun -> Aucun"
+
+#, python-format
+msgid ""
+"None of the %(parents)s on this page has %(children)s. Check the \"Linked"
+" to %(parent)s by\" column of the %(children)s level."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21123,6 +21151,12 @@ msgstr "Le rôle a été dupliqué avec succès."
 msgid "The role has been updated successfully."
 msgstr "Le rôle a été mis à jour avec succès."
 
+#, python-format
+msgid ""
+"The row limit of %s was reached, so more rows may match. Filter by ID to "
+"find a specific row, or raise the row limit."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -22683,6 +22717,12 @@ msgstr "Ce filtre n'est encore appliqué à aucun graphique"
 msgid "This filter might be incompatible with current %s"
 msgstr "Ce filtre pourrait être incompatible avec le %s actuel"
 
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] ""
+msgstr[1] ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-4-6) [refs: cs, de, ja,
 # lv, ru, sk, sr, sr_Latn, tr, uk]
 msgid "This folder is currently empty"
@@ -23462,6 +23502,9 @@ msgstr "URL de requête du Token"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+msgid "Too many custom time presets"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
@@ -23485,6 +23528,10 @@ msgid ""
 msgstr ""
 "Trop de sous-graphes demandées. Le maximum autorisé est de %(max)s, mais "
 "%(count)s ont été demandées."
+
+#, python-format
+msgid "Too many time presets: %s. A dashboard can have at most %s."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -26907,6 +26954,9 @@ msgstr "p. ex., xy12345.us-east-2.aws"
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "ex. : pipeline CI/CD, script d'analyse"
 
+msgid "e.g., Last 5 minutes"
+msgstr ""
+
 msgid "edit mode"
 msgstr "mode edition"
 
@@ -27172,6 +27222,9 @@ msgstr "minutes"
 msgid "month"
 msgstr "mois"
 
+msgid "month to date"
+msgstr ""
+
 #, python-brace-format
 msgid "more than {max} {name}"
 msgstr "plus de {max} {name}"
@@ -27329,6 +27382,9 @@ msgstr "Autorisation requise"
 
 msgid "quarter"
 msgstr "trimestre"
+
+msgid "quarter to date"
+msgstr ""
 
 msgid "queries"
 msgstr "requêtes"
@@ -27624,6 +27680,9 @@ msgstr "semaine se terminant le samedi"
 msgid "week starting Sunday"
 msgstr "semaine débutant le dimanche"
 
+msgid "week to date"
+msgstr ""
+
 msgid "working timeout"
 msgstr "délai d'exécution dépassé"
 
@@ -27641,6 +27700,9 @@ msgstr "y : les valeurs sont normalisées dans chaque ligne"
 
 msgid "year"
 msgstr "année"
+
+msgid "year to date"
+msgstr ""
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""

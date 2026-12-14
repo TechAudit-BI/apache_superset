@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: avsarcoteli@gmail.com\n"
-"POT-Creation-Date: 2026-12-10 10:36+0100\n"
+"POT-Creation-Date: 2026-12-14 23:56+0000\n"
 "PO-Revision-Date: 2024-02-25 14:00+0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: tr\n"
@@ -391,6 +391,10 @@ msgstr "%(rows)d rows döndü"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
+msgstr ""
+
+#, python-format
+msgid "%(start)s to %(end)s of %(total)s+"
 msgstr ""
 
 #. i18n: %(suggestion)s is one quoted parameter name.
@@ -6494,6 +6498,9 @@ msgstr "Kompleks ısımap hücrelerde özel alanlarda mevcut değil"
 msgid "Custom time filter plugin"
 msgstr "Özel zaman filtre eklentisi"
 
+msgid "Custom time presets"
+msgstr ""
+
 msgid "Custom width of the screenshot in pixels"
 msgstr "pikselde görüntünün özel genişliği"
 
@@ -8828,6 +8835,12 @@ msgstr "Verilere karşı doğrulamadan önce bir değer dönüşümü girin."
 
 msgid "Enter alert name"
 msgstr "Alarm adını girin"
+
+msgid ""
+"Enter custom relative time ranges (e.g., \"Last 5 minutes\", \"Last 2 "
+"hours\"). The number can be up to 4 digits (1 to 9999), and the range "
+"cannot reach before year 1."
+msgstr ""
 
 msgid "Enter duration in seconds"
 msgstr "Saniyede süresi girin"
@@ -11325,6 +11338,9 @@ msgstr "Invalid Active operator:   %(operator)s "
 msgid "Invalid currency code in saved metrics"
 msgstr "Invalid para kodu kaydedilen metrics"
 
+msgid "Invalid custom time preset"
+msgstr ""
+
 #, python-format
 msgid "Invalid dashboard id: %(id)s"
 msgstr ""
@@ -11437,6 +11453,12 @@ msgstr "Geçersiz sekme kimlikleri: %(tab_ids)s"
 #, fuzzy, python-format
 msgid "Invalid temporal filter value for column %(column)s"
 msgstr "%(column)s sütunu için geçersiz zamansal filtre değeri"
+
+#, python-format
+msgid ""
+"Invalid time preset: %s. Use the format \"Last <number> <unit>\", e.g. "
+"\"Last 5 minutes\"."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -13852,6 +13874,12 @@ msgstr "Yok Ok"
 
 msgid "None -> None"
 msgstr "Yok Hiçbir şey yok"
+
+#, python-format
+msgid ""
+"None of the %(parents)s on this page has %(children)s. Check the \"Linked"
+" to %(parent)s by\" column of the %(children)s level."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21312,6 +21340,12 @@ msgstr "Gösterim Paneli başarıyla kaydedildi."
 msgid "The role has been updated successfully."
 msgstr "Gösterim Paneli başarıyla kaydedildi."
 
+#, python-format
+msgid ""
+"The row limit of %s was reached, so more rows may match. Filter by ID to "
+"find a specific row, or raise the row limit."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -22840,6 +22874,11 @@ msgstr "Bu filtre henüz hiçbir grafiğe uygulanmadı"
 msgid "This filter might be incompatible with current %s"
 msgstr "Bu filtre mevcut %s ile uyumsuz olabilir"
 
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] ""
+
 msgid "This folder is currently empty"
 msgstr "Bu klasör şu anda boş"
 
@@ -23598,6 +23637,9 @@ msgstr "Hediye İste URIRIRI"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+msgid "Too many custom time presets"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
@@ -23621,6 +23663,10 @@ msgid ""
 msgstr ""
 "Çok fazla alt dilim istendi. İzin verilen maksimum sayı %(max)s, ancak "
 "%(count)s istendi."
+
+#, python-format
+msgid "Too many time presets: %s. A dashboard can have at most %s."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -27104,6 +27150,9 @@ msgstr "e.g. xy12345.us-east-2.aws"
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "örn. CI/CD Pipeline, Analytics Script"
 
+msgid "e.g., Last 5 minutes"
+msgstr ""
+
 msgid "edit mode"
 msgstr "düzenleme modu"
 
@@ -27384,6 +27433,9 @@ msgstr "dakika"
 msgid "month"
 msgstr "ay"
 
+msgid "month to date"
+msgstr ""
+
 #, python-brace-format
 msgid "more than {max} {name}"
 msgstr " {max}     {name}  "
@@ -27547,6 +27599,9 @@ msgstr "yetkilendirme sağlayın"
 
 msgid "quarter"
 msgstr "çeyrek"
+
+msgid "quarter to date"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
@@ -27867,6 +27922,9 @@ msgstr "hafta son Cumartesi"
 msgid "week starting Sunday"
 msgstr "hafta başlangıcı Pazar"
 
+msgid "week to date"
+msgstr ""
+
 msgid "working timeout"
 msgstr "çalışma süresi"
 
@@ -27884,6 +27942,9 @@ msgstr "y: değerler her satır içinde normalleşir"
 
 msgid "year"
 msgstr "yıl"
+
+msgid "year to date"
+msgstr ""
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""
