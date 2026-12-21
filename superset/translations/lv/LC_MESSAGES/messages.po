@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Superset VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 10:36+0100\n"
+"POT-Creation-Date: 2026-12-21 13:51+0000\n"
 "PO-Revision-Date: 2026-03-27 14:01+0200\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: lv\n"
@@ -410,6 +410,10 @@ msgstr "Atgrieztas %(rows)d rindas"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
+msgstr ""
+
+#, python-format
+msgid "%(start)s to %(end)s of %(total)s+"
 msgstr ""
 
 #. i18n: %(suggestion)s is one quoted parameter name.
@@ -6495,6 +6499,9 @@ msgstr "Pielāgotie lauki nav pieejami apkopotajās siltuma kartes šūnās"
 msgid "Custom time filter plugin"
 msgstr "Pielāgots laika filtra spraudnis"
 
+msgid "Custom time presets"
+msgstr ""
+
 msgid "Custom width of the screenshot in pixels"
 msgstr "Pielāgots ekrānuzņēmuma platums pikseļos"
 
@@ -8836,6 +8843,12 @@ msgstr "Pirms validēšanas pret datiem ievadiet vērtības transformāciju."
 
 msgid "Enter alert name"
 msgstr "Ievadiet brīdinājuma nosaukumu"
+
+msgid ""
+"Enter custom relative time ranges (e.g., \"Last 5 minutes\", \"Last 2 "
+"hours\"). The number can be up to 4 digits (1 to 9999), and the range "
+"cannot reach before year 1."
+msgstr ""
 
 msgid "Enter duration in seconds"
 msgstr "Ievadiet ilgumu sekundēs"
@@ -11295,6 +11308,9 @@ msgstr "Nederīgs kumulatīvais operators: %(operator)s"
 msgid "Invalid currency code in saved metrics"
 msgstr "Nederīgs valūtas kods saglabātajos rādītājos"
 
+msgid "Invalid custom time preset"
+msgstr ""
+
 #, python-format
 msgid "Invalid dashboard id: %(id)s"
 msgstr ""
@@ -11407,6 +11423,12 @@ msgstr "Nederīgi cilņu ID: %(tab_ids)s"
 #, fuzzy, python-format
 msgid "Invalid temporal filter value for column %(column)s"
 msgstr "Nederīga laika filtra vērtība kolonnai %(column)s"
+
+#, python-format
+msgid ""
+"Invalid time preset: %s. Use the format \"Last <number> <unit>\", e.g. "
+"\"Last 5 minutes\"."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -13796,6 +13818,12 @@ msgstr "Neviens -> Bulta"
 
 msgid "None -> None"
 msgstr "Neviens -> Neviens"
+
+#, python-format
+msgid ""
+"None of the %(parents)s on this page has %(children)s. Check the \"Linked"
+" to %(parent)s by\" column of the %(children)s level."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21087,6 +21115,12 @@ msgstr "Loma ir veiksmīgi dublēta."
 msgid "The role has been updated successfully."
 msgstr "Loma ir veiksmīgi atjaunināta."
 
+#, python-format
+msgid ""
+"The row limit of %s was reached, so more rows may match. Filter by ID to "
+"find a specific row, or raise the row limit."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -22595,6 +22629,13 @@ msgstr "Šis filtrs vēl netiek piemērots nevienai diagrammai"
 msgid "This filter might be incompatible with current %s"
 msgstr "Šis filtrs var būt nesaderīgs ar pašreizējo %s"
 
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "This folder is currently empty"
 msgstr "Šī mape pašlaik ir tukša"
 
@@ -23356,6 +23397,9 @@ msgstr "Talona pieprasījuma URI"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+msgid "Too many custom time presets"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
@@ -23379,6 +23423,10 @@ msgid ""
 msgstr ""
 "Pieprasīts pārāk daudz apakšsadaļu. Maksimālais atļautais skaits ir "
 "%(max)s, bet tika pieprasīts %(count)s."
+
+#, python-format
+msgid "Too many time presets: %s. A dashboard can have at most %s."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -26788,6 +26836,9 @@ msgstr "piem. xy12345.us-east-2.aws"
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "piem., CI/CD Pipeline, Analytics Script"
 
+msgid "e.g., Last 5 minutes"
+msgstr ""
+
 msgid "edit mode"
 msgstr "rediģēšanas režīms"
 
@@ -27058,6 +27109,9 @@ msgstr "minūtes"
 msgid "month"
 msgstr "mēnesis"
 
+msgid "month to date"
+msgstr ""
+
 #, python-brace-format
 msgid "more than {max} {name}"
 msgstr "vairāk par {max} {name}"
@@ -27218,6 +27272,9 @@ msgstr "Nepieciešama autorizācija"
 
 msgid "quarter"
 msgstr "ceturksnis"
+
+msgid "quarter to date"
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de, fr, it,
 # ja, pt, pt_BR, sl, zh]
@@ -27523,6 +27580,9 @@ msgstr "nedēļa, beidzas sestdienā"
 msgid "week starting Sunday"
 msgstr "nedēļa, sākas svētdienā"
 
+msgid "week to date"
+msgstr ""
+
 msgid "working timeout"
 msgstr "darbības noilgums"
 
@@ -27540,6 +27600,9 @@ msgstr "y: vērtības ir normalizētas katrā rindā"
 
 msgid "year"
 msgstr "gads"
+
+msgid "year to date"
+msgstr ""
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""

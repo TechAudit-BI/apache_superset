@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 10:36+0100\n"
+"POT-Creation-Date: 2026-12-21 13:51+0000\n"
 "PO-Revision-Date: 2026-03-31 02:00-0700\n"
 "Last-Translator: Maazin Ahamed\n"
 "Language: ta\n"
@@ -408,6 +408,10 @@ msgstr "%(rows)d வரிசைகள் கிடைத்தன"
 
 #, python-format
 msgid "%(start)s to %(end)s of %(total)s"
+msgstr ""
+
+#, python-format
+msgid "%(start)s to %(end)s of %(total)s+"
 msgstr ""
 
 #. i18n: %(suggestion)s is one quoted parameter name.
@@ -6555,6 +6559,9 @@ msgstr "திரட்டப்பட்ட (aggregated) ஹீட்மேப�
 msgid "Custom time filter plugin"
 msgstr "தனிப்பயன் நேர வடிகட்டி செருகுநிரல்"
 
+msgid "Custom time presets"
+msgstr ""
+
 msgid "Custom width of the screenshot in pixels"
 msgstr "திரைப்பிடிப்பின் (screenshot) தனிப்பயன் அகலம் (பிக்சல்களில்)"
 
@@ -8886,6 +8893,12 @@ msgstr "தரவுக்கு எதிராகச் சரிபார்�
 
 msgid "Enter alert name"
 msgstr "எச்சரிக்கை பெயரை உள்ளிடவும்"
+
+msgid ""
+"Enter custom relative time ranges (e.g., \"Last 5 minutes\", \"Last 2 "
+"hours\"). The number can be up to 4 digits (1 to 9999), and the range "
+"cannot reach before year 1."
+msgstr ""
 
 msgid "Enter duration in seconds"
 msgstr "கால அளவை விநாடிகளில் உள்ளிடவும்"
@@ -11334,6 +11347,9 @@ msgstr "தவறான ஒட்டுமொத்த இயக்கி (cumul
 msgid "Invalid currency code in saved metrics"
 msgstr "சேமிக்கப்பட்ட அளவீடுகளில் தவறான நாணயக் குறியீடு உள்ளது"
 
+msgid "Invalid custom time preset"
+msgstr ""
+
 #, python-format
 msgid "Invalid dashboard id: %(id)s"
 msgstr ""
@@ -11446,6 +11462,12 @@ msgstr "தவறான தாவல் ஐடிகள்: %(tab_ids)s"
 #, fuzzy, python-format
 msgid "Invalid temporal filter value for column %(column)s"
 msgstr "%(column)s நெடுவரிசைக்கான செல்லாத கால அடிப்படையிலான வடிகட்டி மதிப்பு"
+
+#, python-format
+msgid ""
+"Invalid time preset: %s. Use the format \"Last <number> <unit>\", e.g. "
+"\"Last 5 minutes\"."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -13826,6 +13848,12 @@ msgstr "ஏதுமில்லை -> அம்பு"
 
 msgid "None -> None"
 msgstr "ஏதுமில்லை -> ஏதுமில்லை"
+
+#, python-format
+msgid ""
+"None of the %(parents)s on this page has %(children)s. Check the \"Linked"
+" to %(parent)s by\" column of the %(children)s level."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
@@ -21010,6 +21038,12 @@ msgstr "பாத்திரம் வெற்றிகரமாக நகல�
 msgid "The role has been updated successfully."
 msgstr "பாத்திரம் வெற்றிகரமாக புதுப்பிக்கப்பட்டது."
 
+#, python-format
+msgid ""
+"The row limit of %s was reached, so more rows may match. Filter by ID to "
+"find a specific row, or raise the row limit."
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid ""
@@ -22506,6 +22540,12 @@ msgstr "இந்த வடிகட்டி இதுவரை எந்த �
 msgid "This filter might be incompatible with current %s"
 msgstr "இந்த வடிகட்டி தற்போதைய %s உடன் இணக்கமற்றதாக இருக்கலாம்"
 
+#, python-format
+msgid "This filter needs a value before the changes can be applied: %s"
+msgid_plural "These filters need a value before the changes can be applied: %s"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "This folder is currently empty"
 msgstr "இந்த கோப்புறை தற்போது காலியாக உள்ளது"
 
@@ -23258,6 +23298,9 @@ msgstr "டோக்கன் கோரிக்கை URI"
 msgid "Tokens expired or expiring soon"
 msgstr ""
 
+msgid "Too many custom time presets"
+msgstr ""
+
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy
 msgid "Too many preview requests for this dataset. Wait a moment and try again."
@@ -23282,6 +23325,10 @@ msgid ""
 msgstr ""
 "மிக அதிகமான துணை-துண்டுகள் கோரப்பட்டுள்ளன. அனுமதிக்கப்பட்ட அதிகபட்சம் "
 "%(max)s, ஆனால் %(count)s கோரப்பட்டுள்ளன."
+
+#, python-format
+msgid "Too many time presets: %s. A dashboard can have at most %s."
+msgstr ""
 
 # Machine-translated via backfill_po.py (claude-sonnet-5-5) [refs: de]
 #, fuzzy, python-format
@@ -26678,6 +26725,9 @@ msgstr "உதாரணமாக: xy12345.us-east-2.aws"
 msgid "e.g., CI/CD Pipeline, Analytics Script"
 msgstr "எ.கா., CI/CD பைப்லைன், பகுப்பாய்வு ஸ்கிரிப்ட்"
 
+msgid "e.g., Last 5 minutes"
+msgstr ""
+
 msgid "edit mode"
 msgstr "எடிட் பயன்முறை"
 
@@ -26950,6 +27000,9 @@ msgstr "நிமிடங்கள்"
 msgid "month"
 msgstr "மாதம்"
 
+msgid "month to date"
+msgstr ""
+
 #, python-brace-format
 msgid "more than {max} {name}"
 msgstr "{max} {name} ஐ விட அதிகமானது"
@@ -27110,6 +27163,9 @@ msgstr "அங்கீகாரம் வழங்கவும்"
 
 msgid "quarter"
 msgstr "காலாண்டு"
+
+msgid "quarter to date"
+msgstr ""
 
 #, fuzzy
 msgid "queries"
@@ -27414,6 +27470,9 @@ msgstr "சனிக்கிழமையுடன் முடியும் �
 msgid "week starting Sunday"
 msgstr "ஞாயிற்றுக்கிழமையுடன் தொடங்கும் வாரம்"
 
+msgid "week to date"
+msgstr ""
+
 msgid "working timeout"
 msgstr "செயல்பாட்டு காலாவதி"
 
@@ -27431,6 +27490,9 @@ msgstr "y: மதிப்புகள் ஒவ்வொரு வரிசை�
 
 msgid "year"
 msgstr "ஆண்டு"
+
+msgid "year to date"
+msgstr ""
 
 msgid "you do not have permission to edit this dashboard."
 msgstr ""
